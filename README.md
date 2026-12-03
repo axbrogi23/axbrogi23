@@ -1,4 +1,4 @@
-```markdown
+
 <h1 align="center">Hola, soy Axel Brogi 👋</h1>
 
 <h3 align="center">Estudiante de Ingeniería en Informática | Desarrollador de Software</h3>
@@ -9,7 +9,7 @@
   </a>
 </p>
 
----
+
 
 ## 👨‍💻 Sobre mí
 
