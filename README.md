@@ -1,43 +1,102 @@
-# axbrogi23
+```markdown
+<h1 align="center">Hola, soy Axel Brogi 👋</h1>
 
-Desarrollador Fullstack en formación, con interés en desarrollo web y bases de datos.
+<h3 align="center">Estudiante de Ingeniería en Informática | Desarrollador de Software</h3>
 
----
-
-## Perfil
-
-Estudiante de desarrollo Fullstack. Trabajo en proyectos académicos y personales que involucran aplicaciones web, lógica de negocio y persistencia de datos. Busco consolidar buenas prácticas de desarrollo, organización de código y diseño de bases de datos.
-
----
-
-## Stack técnico
-
-| Área | Tecnologías |
-|------|-------------|
-| Frontend | HTML5 |
-| Backend | Java |
-| Bases de datos | SQL |
-| Contenedores | Docker |
-| Herramientas | Git, GitHub |
+<p align="center">
+  <a href="https://github.com/axbrogi23">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## Proyectos
+## 👨‍💻 Sobre mí
 
-### [biblioteca](https://github.com/axbrogi23/biblioteca)
-Sistema de gestión de biblioteca desarrollado con HTML. Incluye estructura de interfaz y organización de módulos.
+Soy estudiante de **Ingeniería en Informática en Duoc UC**, interesado en el desarrollo de software y la creación de soluciones tecnológicas.
 
-### [lexicon-fullstack-proyecto](https://github.com/axbrogi23/lexicon-fullstack-proyecto)
-Proyecto de evaluación Fullstack desarrollado en Java, orientado a la implementación de lógica de negocio y estructura de aplicación.
+Me enfoco principalmente en el desarrollo **Full Stack**, trabajando tanto en interfaces de usuario como en lógica de negocio, APIs REST y bases de datos.
 
-### [innovatech-devops-final](https://github.com/axbrogi23/innovatech-devops-final)
-Proyecto final con contenedores. Incluye configuración mediante Dockerfile para el despliegue de la aplicación.
+Me gusta aprender nuevas tecnologías, trabajar en proyectos académicos y personales, y mejorar constantemente mis habilidades como desarrollador.
 
-### [Fullstack-1](https://github.com/axbrogi23/Fullstack-1)
-Prácticas de desarrollo Fullstack con HTML, enfocadas en maquetación y estructura web.
+- 🎓 Estudiante de Ingeniería en Informática.
+- 💻 Interesado en desarrollo Full Stack.
+- 🚀 Desarrollando proyectos web y aplicaciones.
+- 📚 En constante aprendizaje y crecimiento profesional.
 
 ---
 
-## Contacto
+## 🛠️ Tecnologías y herramientas
 
-- GitHub: [github.com/axbrogi23](https://github.com/axbrogi23)
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
+</p>
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring" />
+</p>
+
+### Bases de datos
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+### Herramientas
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea" />
+</p>
+
+---
+
+## 🚀 Proyectos destacados
+
+### 🛒 AkumaTech – Tienda Gamer
+Proyecto Full Stack desarrollado como parte de Full Stack II.
+
+- Frontend desarrollado con React y Vite.
+- Backend desarrollado con Java y Spring Boot.
+- API REST para autenticación y gestión de productos.
+- CRUD de autenticación y productos.
+- Integración con PostgreSQL.
+- Autenticación mediante JWT.
+
+**Repositorios:**
+- [Frontend](https://github.com/axbrogi23/AkumaTech_Frontend)
+- [Backend](https://github.com/axbrogi23/AkumaTech_Backend)
+
+### 🤖 Tutor Virtual ESUCAR
+Proyecto académico enfocado en el desarrollo de una aplicación de tutoría virtual.
+
+- [Ver repositorio](https://github.com/rogodoyr/tutor-virtual-esucar)
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=axbrogi23&show_icons=true&theme=tokyonight&hide_border=true&locale=es" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axbrogi23&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=axbrogi23&theme=tokyonight&hide_border=true&locale=es" />
+</p>
+
+---
+
+## 📫 Contacto
+
+<p align="center">
+  <a href="https://github.com/axbrogi23">
+    <img src="https://img.shields.io/badge/GitHub-Axel_Brogi-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"El aprendizaje constante es parte del desarrollo."</i>
+</p>
+```
