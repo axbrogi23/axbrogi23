@@ -25,6 +25,8 @@
 - También me interesa especialmente el desarrollo en base de datos **SQL**, la creación de datos, tablas, modelo entidad relación y no relacional de datos (MER), **PL/SQL**.
 - Actualmente me encuentro fortaleciendo mis conocimientos mediante proyectos académicos y personales, buscando mejorar mis habilidades técnicas y adquirir experiencia en el desarrollo de software.
 
+---
+
 - 🎓 Estudiante de Ingeniería en Informática.
 - 💻 Interesado en desarrollo Full Stack.
 - 🚀 Desarrollo de aplicaciones web y soluciones de software.
