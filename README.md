@@ -22,7 +22,7 @@
 ¡Hola! Soy Axel, estudiante de **Ingeniería en Informática en Duoc UC**, apasionado por la tecnología y el desarrollo de software.
 
 Me interesa especialmente el desarrollo **Full Stack**, la creación de aplicaciones web, el diseño de APIs REST y la implementación de soluciones tecnológicas.
-
+También me interesa especialmente la base de datos **SQL**, la creación de datos, tablas, modelo entidad relacional y no relacional de datos (MER), **PLSQL**.
 Actualmente me encuentro fortaleciendo mis conocimientos mediante proyectos académicos y personales, buscando mejorar mis habilidades técnicas y adquirir experiencia en el desarrollo de software.
 
 - 🎓 Estudiante de Ingeniería en Informática.
